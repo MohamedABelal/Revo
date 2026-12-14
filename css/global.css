@@ -9,6 +9,11 @@
     --text-main: #ffffff;
     --text-muted: #8b9bb4;
     --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    /* Brand tokens — see brand sheet: Revo Ink / Revo Orange */
+    --brand-ink: #0b0f19;
+    --brand-orange: #f16102;
+    /* The header carries the stacked lockup, so it is taller than a text logo */
+    --header-h: 104px;
 }
 
 * {
@@ -18,11 +23,18 @@
     scroll-behavior: smooth;
 }
 
+/* The decorative glow layers and the off-canvas mobile menu both extend past
+   the viewport edge. Clip at the root so the page cannot be dragged sideways
+   and content is never cut off (this was shifting every page by up to 144px). */
+html,
+html body {
+    overflow-x: clip;
+}
+
 body {
     font-family: 'Tajawal', 'Outfit', sans-serif;
     background-color: var(--bg-color);
     color: var(--text-main);
-    overflow-x: hidden;
     line-height: 1.6;
 }
 
@@ -32,8 +44,8 @@ body {
     width: 700px;
     height: 700px;
     background: radial-gradient(circle, var(--accent-glow) 0%, rgba(11, 15, 25, 0) 70%);
-    top: -10%;
-    left: -10%;
+    top: 0;
+    left: 0;
     z-index: -1;
     filter: blur(80px);
     pointer-events: none;
@@ -45,7 +57,7 @@ body {
     height: 600px;
     background: radial-gradient(circle, rgba(74, 111, 165, 0.15) 0%, rgba(11, 15, 25, 0) 70%);
     top: 40%;
-    right: -10%;
+    right: 0;
     z-index: -1;
     filter: blur(80px);
     pointer-events: none;
@@ -69,12 +81,13 @@ header {
     top: 0;
     left: 0;
     width: 100%;
+    min-height: var(--header-h);
     z-index: 1000;
     background: rgba(8, 7, 13, 0.7);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--card-border);
-    padding: 1.2rem 5%;
+    padding: 1.1rem 5%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -101,6 +114,14 @@ header.scrolled {
     text-decoration: none;
 }
 
+/* Approved lockup: stacked "Revo." + ريفو, minimum 140px wide per the brand sheet */
+.logo img,
+.footer-logo img {
+    display: block;
+    height: auto;
+    width: 140px;
+}
+
 .logo i {
     background: var(--primary-gradient);
     -webkit-background-clip: text;
@@ -117,6 +138,7 @@ nav a {
     color: var(--text-muted);
     text-decoration: none;
     font-weight: 500;
+    white-space: nowrap;
     transition: var(--transition);
     font-size: 0.95rem;
     position: relative;
@@ -199,6 +221,10 @@ footer {
     font-family: 'Outfit', sans-serif;
 }
 
+.footer-logo img {
+    width: 150px;
+}
+
 .footer-links {
     display: flex;
     justify-content: center;
@@ -259,6 +285,20 @@ footer {
    RESPONSIVE BREAKPOINTS — Global
    ===================================================== */
 
+/* --- Narrow desktop (1101px – 1280px): tighten the bar so it stays on one line --- */
+@media (max-width: 1280px) and (min-width: 1101px) {
+    nav {
+        gap: 1.15rem;
+    }
+    nav a {
+        font-size: 0.92rem;
+    }
+    .cta-btn {
+        padding: 0.6rem 1.1rem;
+        font-size: 0.85rem;
+    }
+}
+
 /* --- Tablet (768px – 991px) --- */
 @media (max-width: 991px) {
     header {
@@ -283,8 +323,10 @@ footer {
     }
 }
 
-/* --- Mobile Menu Trigger --- */
-@media (max-width: 768px) {
+/* --- Mobile Menu Trigger ---
+   The full navigation needs the width; below 1100px the lockup + 6 links + CTA
+   no longer fit on one line, so the drawer takes over earlier. */
+@media (max-width: 1100px) {
     header {
         padding: 1rem 5%;
     }
@@ -295,10 +337,10 @@ footer {
 
     nav {
         position: fixed;
-        top: 68px;
+        top: var(--header-h);
         right: -100%;
         width: 100%;
-        height: calc(100vh - 68px);
+        height: calc(100vh - var(--header-h));
         background: rgba(8, 7, 13, 0.98);
         backdrop-filter: blur(20px);
         -webkit-backdrop-filter: blur(20px);
