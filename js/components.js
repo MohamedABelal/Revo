@@ -38,11 +38,11 @@ document.addEventListener('DOMContentLoaded', () => {
             // ENGLISH NAVBAR
             headerPlaceholder.innerHTML = `
             <header id="header">
-                <a href="${isHomePage ? '#' : prefix + 'en/index.html'}" class="logo" style="display: flex; align-items: center; padding: 0;">
-                    <img src="${prefix}images/LogoArtboard 5.png" alt="REVO" style="height: 38px; width: auto; object-fit: contain; background: #ffffff; padding: 4px 10px; border-radius: 6px; box-shadow: 0 4px 12px rgba(255,255,255,0.1);">
+                <a href="${prefix}en/index.html" class="logo" style="display: flex; align-items: center; padding: 0;">
+                    <img src="${prefix}images/brand/revo-lockup-on-dark-web.svg" alt="Revo - ريفو" width="140" height="81">
                 </a>
                 <nav id="nav-menu">
-                    <a href="${isHomePage ? '#' : prefix + 'en/index.html'}" class="${isHomePage ? 'active' : ''}">Home</a>
+                    <a href="${prefix}en/index.html" class="${isHomePage ? 'active' : ''}">Home</a>
                     <a href="${isHomePage ? '#services' : prefix + 'en/index.html#services'}">Services</a>
                     <a href="${isHomePage ? '#pricing' : prefix + 'en/index.html#pricing'}">Pricing</a>
                     <a href="${prefix}en/blog.html" class="${isBlogPage || isBlogFolder ? 'active' : ''}">Blog</a>
@@ -52,11 +52,11 @@ document.addEventListener('DOMContentLoaded', () => {
                     <!-- Language Toggle to Arabic -->
                     <a href="${isBlogFolder ? '../../Blogs/' + pageName : '../' + pageName}" class="lang-switch" style="border: 1px solid var(--card-border); padding: 0.35rem 0.8rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600; text-decoration: none; color: var(--text-muted); transition: var(--transition);">عربي</a>
                     
-                    <a href="https://wa.me/201017595829" target="_blank" class="cta-btn">
+                    <a href="https://wa.me/201017595829" target="_blank" rel="noopener" class="cta-btn">
                         Free Consultation <i class="fa-solid fa-chevron-right"></i>
                     </a>
                 </nav>
-                <div class="menu-toggle" id="menu-btn">
+                <div class="menu-toggle" id="menu-btn" role="button" tabindex="0" aria-label="القائمة / Menu" aria-expanded="false" aria-controls="nav-menu">
                     <i class="fa-solid fa-bars"></i>
                 </div>
             </header>
@@ -65,11 +65,11 @@ document.addEventListener('DOMContentLoaded', () => {
             // ARABIC NAVBAR
             headerPlaceholder.innerHTML = `
             <header id="header">
-                <a href="${isHomePage ? '#' : prefix + 'index.html'}" class="logo" style="display: flex; align-items: center; padding: 0;">
-                    <img src="${prefix}images/LogoArtboard 5.png" alt="REVO" style="height: 38px; width: auto; object-fit: contain; background: #ffffff; padding: 4px 10px; border-radius: 6px; box-shadow: 0 4px 12px rgba(255,255,255,0.1);">
+                <a href="${prefix}index.html" class="logo" style="display: flex; align-items: center; padding: 0;">
+                    <img src="${prefix}images/brand/revo-lockup-on-dark-web.svg" alt="Revo - ريفو" width="140" height="81">
                 </a>
                 <nav id="nav-menu">
-                    <a href="${isHomePage ? '#' : prefix + 'index.html'}" class="${isHomePage ? 'active' : ''}">الرئيسية</a>
+                    <a href="${prefix}index.html" class="${isHomePage ? 'active' : ''}">الرئيسية</a>
                     <a href="${isHomePage ? '#services' : prefix + 'index.html#services'}">الخدمات</a>
                     <a href="${isHomePage ? '#pricing' : prefix + 'index.html#pricing'}">باقاتنا</a>
                     <a href="${prefix}blog.html" class="${isBlogPage || isBlogFolder ? 'active' : ''}">المدونة</a>
@@ -79,11 +79,11 @@ document.addEventListener('DOMContentLoaded', () => {
                     <!-- Language Toggle to English -->
                     <a href="${isBlogFolder ? '../en/Blogs/' + pageName : 'en/' + pageName}" class="lang-switch" style="border: 1px solid var(--card-border); padding: 0.35rem 0.8rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600; text-decoration: none; color: var(--text-muted); transition: var(--transition);">EN</a>
                     
-                    <a href="https://wa.me/201017595829" target="_blank" class="cta-btn">
+                    <a href="https://wa.me/201017595829" target="_blank" rel="noopener" class="cta-btn">
                         استشارة مجانية <i class="fa-solid fa-chevron-left"></i>
                     </a>
                 </nav>
-                <div class="menu-toggle" id="menu-btn">
+                <div class="menu-toggle" id="menu-btn" role="button" tabindex="0" aria-label="القائمة / Menu" aria-expanded="false" aria-controls="nav-menu">
                     <i class="fa-solid fa-bars"></i>
                 </div>
             </header>
@@ -98,11 +98,11 @@ document.addEventListener('DOMContentLoaded', () => {
             // ENGLISH FOOTER
             footerPlaceholder.innerHTML = `
             <footer>
-                <a href="${isHomePage ? '#' : prefix + 'en/index.html'}" class="footer-logo" style="display: inline-block;">
-                    <img src="${prefix}images/LogoArtboard 5.png" alt="REVO" style="height: 46px; width: auto; object-fit: contain; background: #ffffff; padding: 6px 12px; border-radius: 8px; box-shadow: 0 4px 12px rgba(255,255,255,0.1);">
+                <a href="${prefix}en/index.html" class="footer-logo" style="display: inline-block;">
+                    <img src="${prefix}images/brand/revo-lockup-on-dark-web.svg" alt="Revo - ريفو" width="150" height="87">
                 </a>
                 <div class="footer-links">
-                    <a href="${isHomePage ? '#' : prefix + 'en/index.html'}">Home</a>
+                    <a href="${prefix}en/index.html">Home</a>
                     <a href="${isHomePage ? '#services' : prefix + 'en/index.html#services'}">Services</a>
                     <a href="${isHomePage ? '#pricing' : prefix + 'en/index.html#pricing'}">Pricing</a>
                     <a href="${prefix}en/blog.html" class="${isBlogPage || isBlogFolder ? 'active' : ''}">Blog</a>
@@ -110,10 +110,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <a href="${isHomePage ? '#contact' : prefix + 'en/index.html#contact'}">Contact</a>
                 </div>
                 <div class="social-icons">
-                    <a href="#" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
-                    <a href="#" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="#" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="https://wa.me/201017595829" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://wa.me/201017595829" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
                 </div>
                 <div class="copyright">
                     &copy; 2026 REVO Agency for Advertising & Digital Marketing. All rights reserved.
@@ -124,11 +121,11 @@ document.addEventListener('DOMContentLoaded', () => {
             // ARABIC FOOTER
             footerPlaceholder.innerHTML = `
             <footer>
-                <a href="${isHomePage ? '#' : prefix + 'index.html'}" class="footer-logo" style="display: inline-block;">
-                    <img src="${prefix}images/LogoArtboard 5.png" alt="REVO" style="height: 46px; width: auto; object-fit: contain; background: #ffffff; padding: 6px 12px; border-radius: 8px; box-shadow: 0 4px 12px rgba(255,255,255,0.1);">
+                <a href="${prefix}index.html" class="footer-logo" style="display: inline-block;">
+                    <img src="${prefix}images/brand/revo-lockup-on-dark-web.svg" alt="Revo - ريفو" width="150" height="87">
                 </a>
                 <div class="footer-links">
-                    <a href="${isHomePage ? '#' : prefix + 'index.html'}">الرئيسية</a>
+                    <a href="${prefix}index.html">الرئيسية</a>
                     <a href="${isHomePage ? '#services' : prefix + 'index.html#services'}">الخدمات</a>
                     <a href="${isHomePage ? '#pricing' : prefix + 'index.html#pricing'}">باقاتنا</a>
                     <a href="${prefix}blog.html" class="${isBlogPage || isBlogFolder ? 'active' : ''}">المدونة</a>
@@ -136,10 +133,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <a href="${isHomePage ? '#contact' : prefix + 'index.html#contact'}">تواصل معنا</a>
                 </div>
                 <div class="social-icons">
-                    <a href="#" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
-                    <a href="#" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="#" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="https://wa.me/201017595829" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://wa.me/201017595829" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
                 </div>
                 <div class="copyright">
                     &copy; 2026 وكالة ريفو للدعاية والإعلان والتسويق الرقمي (Revo Agency). جميع الحقوق محفوظة.
@@ -174,10 +168,18 @@ function setupHeaderEvents() {
     const navMenu = document.getElementById('nav-menu');
 
     if (menuBtn && navMenu) {
+        menuBtn.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                menuBtn.click();
+            }
+        });
         menuBtn.addEventListener('click', function() {
             navMenu.classList.toggle('active');
             const icon = menuBtn.querySelector('i');
-            if (navMenu.classList.contains('active')) {
+            const open = navMenu.classList.contains('active');
+            menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            if (open) {
                 icon.classList.remove('fa-bars');
                 icon.classList.add('fa-xmark');
             } else {
@@ -191,6 +193,7 @@ function setupHeaderEvents() {
         navLinks.forEach(link => {
             link.addEventListener('click', () => {
                 navMenu.classList.remove('active');
+                menuBtn.setAttribute('aria-expanded', 'false');
                 const icon = menuBtn.querySelector('i');
                 if (icon) {
                     icon.classList.remove('fa-xmark');

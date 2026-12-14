@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الصفحة غير موجودة | ريفو</title>
+    <meta name="description" content="الصفحة التي تبحث عنها غير موجودة. ارجع إلى الصفحة الرئيسية لوكالة ريفو.">
+    <meta name="robots" content="noindex,follow">
+    <link rel="icon" href="/images/brand/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="/images/brand/favicon-192.png" sizes="192x192" type="image/png">
+    <link rel="apple-touch-icon" href="/images/brand/favicon-180.png">
+    <meta name="theme-color" content="#0B0F19">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/global.css">
+    <style>
+        .notfound {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 6rem 5% 4rem;
+            position: relative;
+        }
+        .notfound img {
+            width: 150px;
+            height: auto;
+            margin-bottom: 2.5rem;
+        }
+        .notfound .code {
+            font-family: 'Outfit', sans-serif;
+            font-size: 5rem;
+            font-weight: 800;
+            line-height: 1;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+        .notfound h1 {
+            font-size: 1.9rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        .notfound p {
+            color: var(--text-muted);
+            max-width: 520px;
+            margin-bottom: 2.5rem;
+        }
+        .notfound .actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .notfound a.btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.9rem 1.8rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: var(--transition);
+        }
+        .notfound a.primary {
+            background: var(--primary-gradient);
+            color: #fff;
+        }
+        .notfound a.secondary {
+            border: 1px solid var(--card-border);
+            color: var(--text-main);
+        }
+        .notfound a.btn:hover { transform: translateY(-2px); }
+        .notfound .en {
+            margin-top: 2.5rem;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+    <div class="ambient-glow"></div>
+    <main class="notfound">
+        <img src="/images/brand/revo-lockup-on-dark-web.svg" alt="Revo - ريفو">
+        <div class="code">404</div>
+        <h1>الصفحة غير موجودة</h1>
+        <p>الرابط الذي فتحته غير صحيح أو أن الصفحة تم نقلها. تقدر ترجع للصفحة الرئيسية أو تتواصل معنا مباشرة.</p>
+        <div class="actions">
+            <a class="btn primary" href="/">الصفحة الرئيسية</a>
+            <a class="btn secondary" href="/blog.html">المدونة</a>
+            <a class="btn secondary" href="https://wa.me/201017595829" target="_blank" rel="noopener">تواصل معنا</a>
+        </div>
+        <p class="en">Page not found. <a href="/en/" style="color: var(--brand-orange);">Go to the English site</a>.</p>
+    </main>
+</body>
+</html>
